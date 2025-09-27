@@ -1,0 +1,48 @@
+#box{
+    width: 600 px;
+    height: 400px;
+    background-color: blue;
+
+}
+button{
+    background-color: green;
+}
+.container {
+    /* Enables Flexbox layout for direct children */
+    display: flex; 
+    
+    /* Distributes space between the two divs and pushes them to the edges */
+    justify-content: space-between; 
+    
+    /* Centers the divs vertically in the container */
+    align-items: center; 
+    
+    /* Gives the container a width so the side-by-side effect is visible */
+    width: 80%; /* Adjust as needed */
+    
+    /* Centers the container on the page */
+    margin: 0 auto; 
+}
+
+/* Optional: To make the divs take up equal space */
+.container > div {
+    flex: 1; /* Makes both children share space equally */
+    padding: 20px; /* Adds some spacing inside */
+}
+
+/* Optional: To prevent the button form div from taking up too much space */
+#box {
+    /* This can override 'flex: 1' if needed for a specific layout */
+    max-width: 400px; 
+    
+}
+
+/* Optional: Basic styling for the box to make it look like a form area */
+#box {
+    background-color: slategrey;
+    border-radius: 8px;
+}
+*{
+    background-color: aqua;
+
+}
